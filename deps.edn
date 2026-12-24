@@ -6,7 +6,7 @@
                          :git/tag "v0.4.6"
                          :git/sha "29c92b7a30824230cb7930064a50a4fb89490db7"}
         jolt-lang/time {:git/url "https://github.com/jolt-lang/time"
-                        :git/tag "v0.0.24" :git/sha "0bbbbe640ef3694859d9c569da0decf6290738df"}
+                        :git/tag "v0.0.25" :git/sha "126d9b9dcc2fad104f83d11a445585b28c58be0d"}
         org.clojure/data.json {:mvn/version "2.5.0"}}
  :aliases {;; the Kimi hooks: bin/jolt-kimi-hook runs jolt-claude.kimi
            :hooks {:extra-deps {io.github.jlt-commons/jolt-claude-plugin
